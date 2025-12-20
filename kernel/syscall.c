@@ -178,7 +178,7 @@ syscall(void)
 
   // trace
   if (p->tracemask & (1 << num)) {
-    printf("%d: syscall %s -> %ld\n",
+    printf("%ld: syscall %s -> %ld\n",
             p->pid, syscallnames[num], p->trapframe->a0);
   }
 }
